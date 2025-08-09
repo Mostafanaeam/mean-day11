@@ -1,0 +1,8 @@
+<button disabled="{{isActive}}">join Now Course1</button>
+<button [disabled]="isActive">join Now Course2</button>
+
+<button [class.active]="isActive"[class.no-active]
+="!isActive">BUY NOW</button>
+
+<button [style.background]="isActive?'red':'blue'">BUY NOW</button>
+
